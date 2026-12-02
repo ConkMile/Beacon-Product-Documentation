@@ -5,7 +5,7 @@ This section provides a collection of product documentation, technical resources
 | Document Category | Description | View / Download |
 |---|---|---|
 | Product Datasheet | Technical specifications, dimensions, interfaces, and performance parameters | [View Datasheet](Link) |
-| Product User Manual | Installation, configuration, and operation instructions for the DX-CP35 Beacon | [View User Manual](Link) |
+| Product User Manual | Installation, configuration, and operation instructions for the  Beacon | [View User Manual](Link) |
 | APP User Guide | Installation, device scanning, configuration, and operation instructions for the DX-SMART APP | [View APP Guide](Link) |
 | SDK & Development Resources | Android SDK, sample code, API documentation, communication protocols, and development guides | [View Development Resources](Link) |
 | Video Tutorials | Product operation, APP configuration, and feature demonstrations | [Watch Videos](Link) |
