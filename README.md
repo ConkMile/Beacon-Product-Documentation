@@ -9,7 +9,6 @@ This section provides a collection of product documentation, technical resources
 | APP User Guide | Installation, device scanning, configuration, and operation instructions for the DX-SMART APP | [View APP Guide](Link) |
 | SDK & Development Resources | Android SDK, sample code, API documentation, communication protocols, and development guides | [View Development Resources](Link) |
 | Video Tutorials | Product operation, APP configuration, and feature demonstrations | [Watch Videos](Link) |
-| FAQs | Frequently asked questions about product usage, configuration, and development | [View FAQs](Link) |
 | Certifications | FCC, EU DoC, RoHS, KC, and other applicable certification documents | [View Certifications](Link) |
 | Test Reports | Low-power consumption tests, antenna performance tests, and other related test reports | [View Test Reports](Link) |
 | Product Selection Guide | Product models, available configurations, and selection information | [View Selection Guide](Link) |
