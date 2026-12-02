@@ -1,31 +1,17 @@
-# 产品资料与文档
+# Product Documentation & Resources
 
-本页面汇总当前产品型号的相关资料，包括产品规格书、使用说明书及其他产品专属资源。
+This section provides a collection of product documentation, technical resources, and related materials for the DX-CP35 Beacon.
 
-认证文件、测试报告及通用技术资料均由独立仓库统一管理，请通过下方链接查看或下载。
-
-## 产品专属资料（Product-Specific Resources）
-
-| 资料类别 | 内容说明 | 查看或下载 |
+| Document Category | Description | View / Download |
 |---|---|---|
-| 产品规格书 | 产品技术参数、尺寸、接口及性能指标 | [查看规格书](链接) |
-| 产品使用说明书 | 本型号 Beacon 的安装、配置及操作说明 | [查看使用说明书](链接) |
-| 常见问题（FAQ） | 本型号产品在使用和配置过程中遇到的常见问题 | [查看 FAQ](链接) |
+| Product Datasheet | Technical specifications, dimensions, interfaces, and performance parameters | [View Datasheet](Link) |
+| Product User Manual | Installation, configuration, and operation instructions for the DX-CP35 Beacon | [View User Manual](Link) |
+| APP User Guide | Installation, device scanning, configuration, and operation instructions for the DX-SMART APP | [View APP Guide](Link) |
+| SDK & Development Resources | Android SDK, sample code, API documentation, communication protocols, and development guides | [View Development Resources](Link) |
+| Video Tutorials | Product operation, APP configuration, and feature demonstrations | [Watch Videos](Link) |
+| FAQs | Frequently asked questions about product usage, configuration, and development | [View FAQs](Link) |
+| Certifications | FCC, EU DoC, RoHS, KC, and other applicable certification documents | [View Certifications](Link) |
+| Test Reports | Low-power consumption tests, antenna performance tests, and other related test reports | [View Test Reports](Link) |
+| Product Selection Guide | Product models, available configurations, and selection information | [View Selection Guide](Link) |
 
-## 认证与测试资料（Certifications & Test Reports）
-
-| 资料类别 | 内容说明 | 查看或下载 |
-|---|---|---|
-| 产品认证文件 | FCC、EU DoC、RoHS、KC 等认证文件 | [查看认证文件](认证仓库链接) |
-| 产品测试报告 | 低功耗测试、天线性能测试及其他相关测试报告 | [查看测试报告](认证仓库链接) |
-
-## 公共技术资料（Shared Technical Resources）
-
-| 资料类别 | 内容说明 | 查看或下载 |
-|---|---|---|
-| APP 使用指南 | DX-SMART APP 的安装、设备搜索、配置及操作说明 | [查看 APP 手册](公共资料链接) |
-| SDK 与开发资料 | Android SDK、示例代码、API 文档、通信协议及开发指南 | [查看开发资料](公共资料链接) |
-| 视频教程 | Beacon 通用操作、APP 配置及功能使用教程 | [观看视频](公共资料链接) |
-| 产品选型指南 | 不同 Beacon 型号、产品系列及功能配置的选型说明 | [查看选型指南](公共资料链接) |
-
-*注：具体资料以各产品实际提供的文件为准。*
+*Note: Some resources are maintained in separate repositories. Please follow the links above to access the relevant documents.*
